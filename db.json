@@ -1,0 +1,29 @@
+{
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. A",
+      "specialty": "Cardiology"
+    },
+    {
+      "id": 2,
+      "name": "Dr. B",
+      "specialty": "Dermatology"
+    },
+    {
+      "id": 3,
+      "name": "Dr. C",
+      "specialty": "Neurology"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "doctorId": 1,
+      "name": "John Doe",
+      "status": "confirmed",
+      "notes": "Initial appointment done"
+    }
+  ],
+  "drafts": []
+}
